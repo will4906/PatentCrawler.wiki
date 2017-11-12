@@ -12,7 +12,7 @@
 ### 2. 没法运行？运行报错？
 1. 程序是基于python写的，我们需要安装[python环境](https://www.python.org/downloads/)。
 2. 程序使用了python的部分依赖，我们可以在文件夹根目录下按住键盘shift键，鼠标点击右键，在弹出的框中选择在此处打开powershell/命令行。输入`pip install -r requirements.txt`
-3. 依赖安装失败，这种情况一般是scrapy的问题，我们需要到[python包收集网址](https://www.lfd.uci.edu/~gohlke/pythonlibs/#twisted)把对应系统，对应python版本的twisted安装包下载下来安装。再下载[pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/)安装，最后在pip install -r requirements.txt
+3. 依赖安装失败，这种情况一般是scrapy的问题，我们需要到[python包收集网址](https://www.lfd.uci.edu/~gohlke/pythonlibs/#twisted)把对应系统，对应python版本的twisted安装包下载下来安装。再下载[pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/)安装，最后在pip install -r requirements.
 
 ### 3. 怎么自定义查询
 详见[https://github.com/will4906/PatentCrawler/wiki/QueryInfo](https://github.com/will4906/PatentCrawler/wiki/QueryInfo)
@@ -27,3 +27,21 @@
 
 ### 6. 有些查询不准确怎么办
 在queryinfo表格中，那些unknow表示作者没有实际测试过。但是应该问题不大的字段。如果有问题，请提交issue，并给出例子。作者尽量修改。
+
+### 7. 验证码识别系统错误
+形如
+```
+Traceback (most recent call last):
+  File "D:/PycharmProjects/net.bjxueche/CoreImage.py", line 82, in <module>
+    text = image_to_string(image=image, boxes=True)
+  File "D:\mysoft\Python\Python35\lib\site-packages\pytesseract\pytesseract.py", line 162, in image_to_string
+    config=config)
+  File "D:\mysoft\Python\Python35\lib\site-packages\pytesseract\pytesseract.py", line 95, in run_tesseract
+    stderr=subprocess.PIPE)
+  File "D:\mysoft\Python\Python35\lib\subprocess.py", line 950, in __init__
+    restore_signals, start_new_session)
+  File "D:\mysoft\Python\Python35\lib\subprocess.py", line 1220, in _execute_child
+    startupinfo)
+FileNotFoundError: [WinError 2] 系统找不到指定的文件。
+```
+解决方案，详见[http://blog.csdn.net/supercooly/article/details/51314659](http://blog.csdn.net/supercooly/article/details/51314659)
