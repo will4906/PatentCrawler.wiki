@@ -1,0 +1,22 @@
+# FAQ
+
+这里搜集到部分使用者使用过程中遇到的问题。
+
+### 1. 下载之后怎么运行?
+熟悉python的开发者可以跳过这个问题。找到main位置运行即可。
+对于不熟悉Python的用户，我们有几种方式可以运行。
+1. 双击main.py（不推荐）因为这样程序遇到错误或者结束会一闪而过，不能准确看到信息。
+2. 在文件夹根目录下按住键盘shift键，鼠标点击右键，在弹出的框中选择在此处打开powershell/命令行。输入`python main.py`。
+3. 下载pycharm，在main位置，右键运行。（推荐）
+
+### 2. 没法运行？运行报错？
+1. 程序是基于python写的，我们需要安装[python环境](https://www.python.org/downloads/)。
+2. 程序使用了python的部分依赖，我们可以在文件夹根目录下按住键盘shift键，鼠标点击右键，在弹出的框中选择在此处打开powershell/命令行。输入`pip install -r requirements.txt`
+3. 依赖安装失败，这种情况一般是scrapy的问题，我们需要到[python包收集网址](https://www.lfd.uci.edu/~gohlke/pythonlibs/#twisted)把对应系统，对应python版本的twisted安装包下载下来安装。再下载[pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/)安装，最后在pip install -r requirements.txt
+
+### 3. 怎么自定义查询
+详见[https://github.com/will4906/PatentCrawler/wiki/QueryInfo](https://github.com/will4906/PatentCrawler/wiki/QueryInfo)
+
+### 4. 下载完收集在哪
+目前仅支持sqlite数据库的数据持久化方式，后期会补上excel格式等。
+至于sqlite如何查看，我们可以下载navicat这个数据库查看软件，建立新连接选择output目录下的后缀为.db的文件即可。
