@@ -1,9 +1,9 @@
 # 查询目标
 
 ## Qucik Start
-在QueryInfo下的SipoTarget配置查询对象, e.g. 
+在query_config下的QUERY_LIST配置查询对象, e.g. 
 ```
-self.queryList = [
+QUERY_LIST = [
             SipoItem(inventor='陈思平', proposer='深圳大学', publish_date=DateSelect('>=', '2001-01-01'),
                      invention_type='实用新型', publish_country='HK'),
             SipoItem(inventor='陈思平', proposer='深圳大学', publish_date=DateSelect('>=', '2001-01-01'),
