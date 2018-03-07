@@ -12,7 +12,7 @@
 ### 2. 没法运行？运行报错？
 1. 程序是基于python写的，我们需要安装[python环境](https://www.python.org/downloads/)。
 2. 程序使用了python的部分依赖，我们可以在文件夹根目录下按住键盘shift键，鼠标点击右键，在弹出的框中选择在此处打开powershell/命令行。输入`pip install -r requirements.txt`
-3. 依赖安装失败，这种情况一般是scrapy的问题，我们需要到[python包收集网址](https://www.lfd.uci.edu/~gohlke/pythonlibs/#twisted)把对应系统，对应python版本的twisted安装包下载下来安装。再下载[pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/)安装，最后在pip install -r requirements.
+3. 依赖安装失败，这种情况一般是scrapy的问题，我们需要到[python包收集网址](https://www.lfd.uci.edu/~gohlke/pythonlibs/#twisted)把对应系统，对应python版本的twisted安装包下载下来安装。再下载[pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/)安装，最后在pip install -r requirements.txt
 
 ### 3. 怎么自定义查询
 详见[https://github.com/will4906/PatentCrawler/wiki/QueryInfo](https://github.com/will4906/PatentCrawler/wiki/QueryInfo)
