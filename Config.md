@@ -15,7 +15,7 @@ password=
 ;程序的代理决定使用https://github.com/jhao104/proxy_pool的代理池作为代理方式，若使用者有更好的方式请自行修改proxy_url
 
 ;是否使用代理[False, True]
-use_proxy=True
+use_proxy=False
 ;代理url，若use_proxy为False则忽略此项
 proxy_url=http://127.0.0.1:5010/get
 
@@ -26,4 +26,15 @@ items=[data, log, chart]
 [request]
 ;请求超时设置，单位秒
 timeout=10
+; 请求延时设置，单位秒
+delay=1
+
+[crawler]
+; 采集内容配置
+; 详情见https://github.com/will4906/PatentCrawler/wiki/Config
+content=[专利名称, 申请号, 申请日, 摘要, 法律状态表]
 ```
+
+### 采集内容配置
+
+现阶段已经可以支持多表
