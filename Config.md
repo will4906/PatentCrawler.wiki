@@ -49,7 +49,7 @@ content=[专利名称, 申请号, 申请日, 摘要, 法律状态表]
 |公开（公告）号|公开号,公布号,公开（公告）号|publish_number|False|False|
 |公开（公告）日|公开日,公布日,公开（公告）日|publish_date|False|False|
 |IPC分类号|IPC分类号|ipc_class_number,IPC,ipc,Ipc|False|False|
-|申请人|申请人,专利权人,专利人|Applicant,applicant,assignee,Assignee,proposer|False|False|
+|申请人|申请人,专利权人,专利人,申请（专利权）人|Applicant,applicant,assignee,Assignee,proposer|False|False|
 |发明人|发明人|Inventor,inventor|False|False|
 |优先权号|优先权号|priority_number|False|False|
 |优先权日|优先权日|priority_date|False|False|
